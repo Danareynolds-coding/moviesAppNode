@@ -1,0 +1,60 @@
+body{
+  background-color:#FFE4E1;
+
+}
+img{
+  display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header{
+  background-color:#c0c0c0;
+}
+h1{
+  color:navy;
+}
+h2{
+  color:rgb(73, 9, 132);
+}
+.top{
+  background-color:#c0c0c0;
+}
+.error {
+    display: flex;f
+    justify-content: center;
+    align-items: center;
+    min-height: 50vh;
+}
+
+.error img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Simple Directional Arrow Pagination */
+.pagination-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.pagination {
+    display: inline-block;
+}
+
+.pagination-arrow {
+    font-size: 30px;
+    margin: 0 20px;
+    color: navy;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.pagination-arrow:hover {
+    color: rgb(73, 9, 132);
+    text-decoration: none;
+}
+
+.pagination-arrow.disabled {
+    color: #ccc;
+    cursor: not-allowed;
+}

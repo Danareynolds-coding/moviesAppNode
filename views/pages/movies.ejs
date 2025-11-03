@@ -1,0 +1,48 @@
+
+    <%- include('../partials/header') %>
+    
+    <main>
+        <div>
+            <div class='top'>
+                <h1 class="text-center"><%= name %></h1>
+            </div>
+            <div class="pagination-container">
+                <div class="pagination">
+                    <% if (prev) { %>
+                        <a href="/<%= endpoint %>?page=<%= prev %>" class="pagination-arrow">← previous</a>
+                    <% } else { %>
+                        <span class="pagination-arrow disabled">←</span>
+                    <% } %>
+                    
+                    <% if (next) { %>
+                        <a href="/<%= endpoint %>?page=<%= next %>" class="pagination-arrow">next →</a>
+                    <% } else { %>
+                        <span class="pagination-arrow disabled">→</span>
+                    <% } %>
+                </div>
+            </div>
+            
+            <div class="container">
+                <div class="row">
+                    <% data.forEach(movie => { %>
+                    <div class="movie-card">
+                        <h3><%= movie.title %></h3>
+                        <figure>
+                            <img src="<%= movie.posterURL %>" alt="poster for <%= movie.title %>" 
+                            <figcaption>                      
+                                <a href="/<%= endpoint %>/<%= movie.id %>">
+                                    <%= movie.title %>
+                                </a>
+                            </figcaption>
+                        </figure>
+                    </div>
+                    <div>
+                        <p><%= movie.imdbid %></p>
+                    </div>
+                    <% }) %>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <%- include('../partials/footers') %>
